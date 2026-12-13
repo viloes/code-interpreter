@@ -23,3 +23,6 @@ services:
     build: !reset null
     image: ghcr.io/librechat-ai/code-interpreter-sandbox-runner:${CODEAPI_IMAGE_TAG}
     pull_policy: missing
+  minio:
+    image: pgsty/minio:latest
+    pull_policy: missing
