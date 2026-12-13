@@ -1,0 +1,25 @@
+services:
+  api:
+    build: !reset null
+    image: ghcr.io/librechat-ai/code-interpreter-api:${CODEAPI_IMAGE_TAG}
+    pull_policy: missing
+  service-worker:
+    build: !reset null
+    image: ghcr.io/librechat-ai/code-interpreter-worker:${CODEAPI_IMAGE_TAG}
+    pull_policy: missing
+  file_server:
+    build: !reset null
+    image: ghcr.io/librechat-ai/code-interpreter-file-server:${CODEAPI_IMAGE_TAG}
+    pull_policy: missing
+  egress_gateway:
+    build: !reset null
+    image: ghcr.io/librechat-ai/code-interpreter-egress-gateway:${CODEAPI_IMAGE_TAG}
+    pull_policy: missing
+  tool_call_server:
+    build: !reset null
+    image: ghcr.io/librechat-ai/code-interpreter-tool-call-server:${CODEAPI_IMAGE_TAG}
+    pull_policy: missing
+  sandbox-runner:
+    build: !reset null
+    image: ghcr.io/librechat-ai/code-interpreter-sandbox-runner:${CODEAPI_IMAGE_TAG}
+    pull_policy: missing
